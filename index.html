@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mesimpayés — On relance vos clients à votre place</title>
+<meta name="description" content="Relance de factures impayées entre professionnels : e-mails, SMS, mise en demeure validée par vous, échéancier. Prix fixe, sans commission. Diagnostic gratuit.">
+<style>
+  :root{--navy:#0f1f3d;--ink:#1b2437;--muted:#5b6478;--amber:#f2a93b;--bg:#fbf8f2;--white:#fff;--line:#e6e1d6}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:var(--white);border-bottom:1px solid var(--line)}
+  .logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em;color:var(--navy)}
+  .logo span{color:var(--amber)}
+  .btn{display:inline-block;background:var(--amber);color:var(--navy);font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+  .btn:hover{filter:brightness(.95)}
+  .hero{padding:72px 6vw 56px;background:var(--navy);color:var(--white)}
+  .hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em;max-width:18ch}
+  .hero p{font-size:1.2rem;max-width:56ch;color:#d6dbe6;margin:0 0 28px}
+  .hero small{display:block;margin-top:14px;color:#aab3c5}
+  section{padding:56px 6vw}
+  h2{font-size:1.7rem;margin:0 0 24px;letter-spacing:-.01em;color:var(--navy)}
+  .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:1.05rem;color:var(--navy)}
+  .card p{margin:0;color:var(--muted)}
+  .steps li{margin-bottom:10px}
+  .price{display:flex;align-items:baseline;gap:8px;margin:6px 0 10px}
+  .price b{font-size:2rem;color:var(--navy)}
+  .price span{color:var(--muted)}
+  .form{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px;max-width:640px}
+  label{display:block;font-weight:600;margin:14px 0 6px}
+  input,select,textarea{width:100%;padding:12px;border:1px solid #cfd4de;border-radius:8px;font-size:1rem;font-family:inherit}
+  .note{font-size:.9rem;color:var(--muted)}
+  footer{padding:28px 6vw;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;background:var(--white)}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">mes<span>impayés</span></div>
+  <a class="btn" href="#diagnostic">Envoyer ma facture</a>
+</header>
+
+<section class="hero">
+  <h1>Combien vos clients vous doivent-ils&nbsp;?</h1>
+  <p>Vous avez fait le travail. On s'occupe de vous faire payer. Relances écrites régulières, mise en demeure que vous validez, échéancier si besoin. Prix fixe annoncé à l'avance, aucune commission sur ce que vous récupérez.</p>
+  <a class="btn" href="#diagnostic">Envoyer ma facture, diagnostic gratuit</a>
+  <small>Pour les dirigeants de TPE et PME qui facturent des professionnels. Factures échues de 1 000 à 10 000 €.</small>
+</section>
+
+<section>
+  <h2>Ce qu'on fait pour vous</h2>
+  <div class="grid">
+    <div class="card"><h3>Vous envoyez une photo ou un PDF</h3><p>Pas de dossier à monter. On vérifie les pièces et on vous dit en 24 h ouvrées si on peut prendre la facture.</p></div>
+    <div class="card"><h3>On relance à votre place</h3><p>E-mails, SMS, courrier. Ton ferme mais courtois, pour garder vos bons clients. Vous validez la mise en demeure avant envoi.</p></div>
+    <div class="card"><h3>Échéancier si nécessaire</h3><p>Quand votre client ne peut pas tout régler d'un coup, on lui propose un calendrier de paiement. Il vous paie directement.</p></div>
+    <div class="card"><h3>Si rien ne bouge</h3><p>Avec votre accord, on transmet les pièces classées à un commissaire de justice ou un avocat partenaire, qui contracte directement avec vous.</p></div>
+  </div>
+</section>
+
+<section style="background:var(--white)">
+  <h2>Des prix fixes, connus à l'avance</h2>
+  <div class="grid">
+    <div class="card"><h3>Le diagnostic</h3><div class="price"><b>Gratuit</b></div><p>Qui doit, depuis quand, quelles preuves, et ce qui est possible ensuite. Sans engagement.</p></div>
+    <div class="card"><h3>La Relance d'un impayé</h3><div class="price"><b>149 €</b><span>HT par facture</span></div><p>Vérification des pièces, relances, mise en demeure validée par vous, échéancier, pièces classées. Frais de recommandé en plus.</p></div>
+    <div class="card"><h3>Le Suivi</h3><div class="price"><b>dès 49 €</b><span>HT par mois</span></div><p>Rappels avant échéance, relance dès le premier jour de retard, tableau de vos factures. Votre première relance est déduite.</p></div>
+  </div>
+  <p class="note" style="margin-top:18px">Nous ne sommes pas avocats et ne donnons pas de conseil juridique. Aucune promesse de résultat : nous refusons les dossiers sans chance raisonnable, et nous vous le disons dès le diagnostic.</p>
+</section>
+
+<section id="diagnostic">
+  <h2>Diagnostic gratuit de vos factures en retard</h2>
+  <!-- À faire avant mise en ligne : remplacer ADRESSE@EXEMPLE.FR par l'adresse qui reçoit les demandes.
+       Le premier envoi déclenche un e-mail d'activation de formsubmit.co à cette adresse. -->
+  <form class="form" action="https://formsubmit.co/ADRESSE@EXEMPLE.FR" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="Nouveau diagnostic mesimpayés">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://www.mesimpayes.fr/merci.html">
+    <label for="nom">Votre nom</label>
+    <input id="nom" name="nom" required>
+    <label for="entreprise">Votre entreprise et votre activité</label>
+    <input id="entreprise" name="entreprise" placeholder="Ex. : Martin Élec, électricité" required>
+    <label for="email">E-mail</label>
+    <input id="email" name="email" type="email" required>
+    <label for="tel">Téléphone</label>
+    <input id="tel" name="telephone" type="tel">
+    <label for="montant">Montant total des factures en retard</label>
+    <select id="montant" name="montant" required>
+      <option value="">Choisir</option>
+      <option>Moins de 1 000 €</option>
+      <option>1 000 à 5 000 €</option>
+      <option>5 000 à 10 000 €</option>
+      <option>Plus de 10 000 €</option>
+    </select>
+    <label for="facture">Votre facture (photo ou PDF, facultatif)</label>
+    <input id="facture" name="facture" type="file" accept=".pdf,image/*">
+    <label for="message">Un mot sur la situation (facultatif)</label>
+    <textarea id="message" name="message" rows="3" placeholder="Depuis quand, ce que le client a répondu…"></textarea>
+    <p class="note">En envoyant ce formulaire, vous acceptez que mesimpayés utilise ces informations pour vous répondre. Voir la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+    <button class="btn" type="submit">Envoyer pour diagnostic gratuit</button>
+  </form>
+</section>
+
+<footer>
+  <div><b>mesimpayés</b> · Relance de factures impayées entre professionnels</div>
+  <div style="margin-top:6px"><a href="confidentialite.html">Politique de confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></div>
+</footer>
+</body>
+</html>
