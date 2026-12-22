@@ -293,6 +293,13 @@
       }).then(function (res) {
         if (timer) clearTimeout(timer);
         if (res.ok) {
+          // Pour la sortie WhatsApp de la page merci (message pré-rempli)
+          try {
+            sessionStorage.setItem('mip_wa', JSON.stringify({
+              nom: payload.nom, entreprise: payload.entreprise,
+              montant: payload.montant, retard: payload.retard
+            }));
+          } catch (e) { /* stockage indisponible : message générique */ }
           window.location.href = 'merci.html';
           return;
         }
